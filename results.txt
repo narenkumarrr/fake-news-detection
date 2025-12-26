@@ -1,0 +1,4 @@
+Accuracy: 98.7%
+Precision: 99.0%
+Recall: 98.2%
+F1-score: 99%
